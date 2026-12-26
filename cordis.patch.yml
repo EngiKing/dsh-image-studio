@@ -1,0 +1,4 @@
+# 图片工坊（dsh-image-studio）的 bundle patch：只向 web roster 插入本插件一条。
+- insert:
+    - id: image-studio
+      name: 'dsh-image-studio'

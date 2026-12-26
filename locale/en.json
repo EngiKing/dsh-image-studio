@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Image Studio",
+    "description": "Generate images right from chat, click an artwork to preview it in the right sidebar, mark a point, rectangle or polygon, and ask the assistant for local or whole-image edits. Runs on your local ComfyUI backend and stores images only in local session data.",
+    "detail": "docs/DETAIL.en.md"
+  }
+}

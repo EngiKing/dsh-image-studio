@@ -1,0 +1,21 @@
+# Dependencies and virtual environments
+node_modules/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local experiment output (large generated files)
+experiments/out/
+experiments/__pycache__/
+
+# Test and coverage output
+coverage/
+.nyc_output/
+
+# Logs and editor / OS files
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
